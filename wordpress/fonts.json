@@ -1,0 +1,3 @@
+{"note":"Font settings for Site Editor > Styles (global styles, settings.typography.fontFamilies.custom). Files are served by jsDelivr from this repo.",
+ "families":[{"name":"Platypi","slug":"platypi","fontFamily":"Platypi, serif","src":"assets/fonts/platypi-variable.woff2","weights":"300 800"},
+             {"name":"Ysabeau Office","slug":"ysabeau-office","fontFamily":"\"Ysabeau Office\", sans-serif","src":"assets/fonts/ysabeau-office-{400,600,700}.woff2","weights":"400, 600, 700"}]}

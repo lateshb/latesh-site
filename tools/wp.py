@@ -92,10 +92,17 @@ def scope(block):
         head=re.sub(r'/\\*.*?\\*/','',head,flags=re.S).strip()
         if head.startswith('@media'): out.append(head+'{'+scope(body)+'}')
         else:
-            sels=[x for x in (scope_sel(s) for s in head.split(',')) if x]
+            parts=[];d=0;cur=''
+            for ch in head:
+                d+=(ch=='(')-(ch==')')
+                if ch==',' and d==0: parts.append(cur);cur=''
+                else: cur+=ch
+            parts.append(cur)
+            if any(x in head for x in ('.lb-menu','.lb-header ul','.lb-header li','.open ul')): i=k; continue
+            sels=[x for x in (scope_sel(s) for s in parts) if x]
             if sels: out.append(','.join(sels)+'{'+body+'}')
         i=k
-    return '\\n'.join(out)
-scoped='body:has(.lb-site){background:#EEF1DF;margin:0}\\n'+scope(RESET+css+extra)
+    return '\n'.join(out)
+scoped='body:has(.lb-site){background:#EEF1DF;margin:0}\n'+scope(RESET+css+extra)
 open('out/site.css','w').write(scoped)
 print('css bytes',len(scoped),'unscoped rules:',[l for l in scoped.split('\\n') if l and not (l.startswith('.lb-site') or l.startswith('@media') or l.startswith('html:has') or l.startswith('body:has'))][:5])
