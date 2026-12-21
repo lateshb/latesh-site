@@ -6,8 +6,8 @@ const fs=require('fs');
 const {registerCoreBlocks}=require('@wordpress/block-library');
 const {createBlock:B,serialize}=require('@wordpress/blocks');
 registerCoreBlocks();
-const M=JSON.parse(fs.readFileSync(__dirname+'/../media.json','utf8'));
-const OUT=__dirname+'/../native/'; fs.mkdirSync(OUT,{recursive:true});
+const M=JSON.parse(fs.readFileSync(__dirname+'/../wordpress/media.json','utf8'));
+const OUT=__dirname+'/../build/'; fs.mkdirSync(OUT,{recursive:true});
 const C=s=>`var:preset|color|${s}`, SP=s=>s==='0'?'0':`var:preset|spacing|${s}`;
 const INK3={width:'3px',color:C('contrast'),radius:'4px',style:'solid'};
 

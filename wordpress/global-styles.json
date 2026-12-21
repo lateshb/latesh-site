@@ -1,0 +1,275 @@
+{
+  "settings": {
+    "typography": {
+      "fontFamilies": {
+        "custom": [
+          {
+            "fontFace": [
+              {
+                "fontDisplay": "swap",
+                "fontFamily": "Platypi",
+                "fontStyle": "normal",
+                "fontWeight": "300 800",
+                "src": [
+                  "https://cdn.jsdelivr.net/gh/lateshb/latesh-site@4c128240451d6d63f76a84ee2fe0d76b4d50a317/assets/fonts/platypi-variable.woff2"
+                ]
+              }
+            ],
+            "fontFamily": "Platypi, serif",
+            "name": "Platypi",
+            "slug": "platypi"
+          },
+          {
+            "fontFace": [
+              {
+                "fontDisplay": "swap",
+                "fontFamily": "Ysabeau Office",
+                "fontStyle": "normal",
+                "fontWeight": "400",
+                "src": [
+                  "https://cdn.jsdelivr.net/gh/lateshb/latesh-site@4c128240451d6d63f76a84ee2fe0d76b4d50a317/assets/fonts/ysabeau-office-400.woff2"
+                ]
+              },
+              {
+                "fontDisplay": "swap",
+                "fontFamily": "Ysabeau Office",
+                "fontStyle": "normal",
+                "fontWeight": "600",
+                "src": [
+                  "https://cdn.jsdelivr.net/gh/lateshb/latesh-site@4c128240451d6d63f76a84ee2fe0d76b4d50a317/assets/fonts/ysabeau-office-600.woff2"
+                ]
+              },
+              {
+                "fontDisplay": "swap",
+                "fontFamily": "Ysabeau Office",
+                "fontStyle": "normal",
+                "fontWeight": "700",
+                "src": [
+                  "https://cdn.jsdelivr.net/gh/lateshb/latesh-site@4c128240451d6d63f76a84ee2fe0d76b4d50a317/assets/fonts/ysabeau-office-700.woff2"
+                ]
+              }
+            ],
+            "fontFamily": "\"Ysabeau Office\", sans-serif",
+            "name": "Ysabeau Office",
+            "slug": "ysabeau-office"
+          }
+        ]
+      },
+      "fontSizes": {
+        "custom": [
+          {
+            "fluid": {
+              "max": "4.75rem",
+              "min": "2.5rem"
+            },
+            "name": "Huge",
+            "size": "4.75rem",
+            "slug": "huge"
+          }
+        ],
+        "theme": [
+          {
+            "fluid": false,
+            "name": "Small",
+            "size": "1.0625rem",
+            "slug": "small"
+          },
+          {
+            "fluid": false,
+            "name": "Medium",
+            "size": "1.1875rem",
+            "slug": "medium"
+          },
+          {
+            "fluid": false,
+            "name": "Large",
+            "size": "1.375rem",
+            "slug": "large"
+          },
+          {
+            "fluid": {
+              "max": "2.125rem",
+              "min": "1.5rem"
+            },
+            "name": "Extra large",
+            "size": "2.125rem",
+            "slug": "x-large"
+          },
+          {
+            "fluid": {
+              "max": "3.25rem",
+              "min": "2rem"
+            },
+            "name": "Extra extra large",
+            "size": "3.25rem",
+            "slug": "xx-large"
+          }
+        ]
+      }
+    },
+    "color": {
+      "palette": {
+        "custom": [
+          {
+            "color": "#CF8440",
+            "name": "Wood",
+            "slug": "wood"
+          }
+        ],
+        "theme": [
+          {
+            "color": "#EEF1DF",
+            "name": "Leaf",
+            "slug": "base"
+          },
+          {
+            "color": "#14291F",
+            "name": "Ink",
+            "slug": "contrast"
+          },
+          {
+            "color": "#F2CE7B",
+            "name": "Butter",
+            "slug": "accent-1"
+          },
+          {
+            "color": "#A3245A",
+            "name": "Pink",
+            "slug": "accent-2"
+          },
+          {
+            "color": "#1C4835",
+            "name": "Forest",
+            "slug": "accent-3"
+          },
+          {
+            "color": "#8A4F1D",
+            "name": "Walnut",
+            "slug": "accent-4"
+          },
+          {
+            "color": "#FFFDF4",
+            "name": "Paper",
+            "slug": "accent-5"
+          },
+          {
+            "color": "color-mix(in srgb, currentColor 20%, transparent)",
+            "name": "Faint line",
+            "slug": "accent-6"
+          }
+        ]
+      }
+    },
+    "layout": {
+      "contentSize": "47rem",
+      "wideSize": "80rem"
+    }
+  },
+  "styles": {
+    "css": "html{scroll-behavior:smooth;scroll-padding-top:1rem}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}a{text-decoration-thickness:2px;text-underline-offset:.22em}:focus-visible{outline:3px solid var(--wp--preset--color--accent-2);outline-offset:4px}.lb-grain{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='52' fill='none' stroke='%238A4F1D' stroke-width='1.5'%3E%3Cpath d='M0 14c150-6 260 8 420 2s300-8 480-2M0 27c120 5 240-7 380 0s120 10 200 4 180-9 320-4M0 40c220-5 380 6 560 0s220-3 340 0'/%3E%3C/svg%3E\")}@media (max-width:781px){.lb-hide-mobile{display:none!important}}.wp-block-search .wp-block-search__input,.wp-block-categories select{font:inherit;color:var(--wp--preset--color--contrast);background:var(--wp--preset--color--accent-5);border:3px solid var(--wp--preset--color--contrast);border-radius:4px;padding:.5rem .75rem;min-height:48px}.wp-block-search .wp-block-search__button{border-radius:4px;min-height:48px}.wp-block-categories select{min-width:14rem;cursor:pointer}",
+    "blocks": {
+      "core/button": {
+        "variations": {
+          "outline": {
+            "border": {
+              "color": "var(--wp--preset--color--contrast)",
+              "width": "3px"
+            },
+            "color": {
+              "background": "transparent",
+              "text": "var(--wp--preset--color--contrast)"
+            }
+          }
+        }
+      }
+    },
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--contrast)"
+    },
+    "elements": {
+      "button": {
+        ":hover": {
+          "border": {
+            "color": "var(--wp--preset--color--accent-2)"
+          },
+          "color": {
+            "background": "var(--wp--preset--color--accent-2)",
+            "text": "var(--wp--preset--color--accent-5)"
+          }
+        },
+        "border": {
+          "color": "var(--wp--preset--color--contrast)",
+          "radius": "4px",
+          "style": "solid",
+          "width": "3px"
+        },
+        "color": {
+          "background": "var(--wp--preset--color--contrast)",
+          "text": "var(--wp--preset--color--accent-5)"
+        },
+        "spacing": {
+          "padding": {
+            "bottom": "0.7rem",
+            "left": "1.4rem",
+            "right": "1.4rem",
+            "top": "0.7rem"
+          }
+        },
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--medium)",
+          "fontWeight": "700",
+          "textDecoration": "none"
+        }
+      },
+      "caption": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--small)",
+          "fontWeight": "600"
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--huge)"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--xx-large)"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--x-large)"
+        }
+      },
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--platypi)",
+          "fontWeight": "500",
+          "letterSpacing": "-0.015em",
+          "lineHeight": "1.1"
+        }
+      },
+      "link": {
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--accent-2)"
+          }
+        },
+        "color": {
+          "text": "currentColor"
+        },
+        "typography": {
+          "textDecoration": "underline"
+        }
+      }
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--ysabeau-office)",
+      "fontSize": "var(--wp--preset--font-size--medium)",
+      "fontWeight": "400",
+      "lineHeight": "1.6"
+    }
+  }
+}
